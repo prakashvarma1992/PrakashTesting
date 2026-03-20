@@ -1,0 +1,36 @@
+"""
+TESTING / DEMO CODE ONLY
+-------------------------------------------------
+All values used here are DUMMY and NON-FUNCTIONAL.
+Safe to upload to GitHub.
+DO NOT use in production.
+"""
+
+# Dummy client details
+CLIENT_NAME = "DUMMY_CLIENT_CORP"
+CLIENT_ID = "DUMMY_CLIENT_12345"
+
+# Dummy credentials (FAKE)
+USERNAME = "test_user_dummy"
+PASSWORD = "DUMMY_PASSWORD_DO_NOT_USE"
+
+# Dummy IP address (Reserved for documentation/testing)
+SERVER_IP = "192.0.2.10"  # RFC 5737 test IP
+
+# Dummy sensitive data (FAKE)
+API_KEY = "FAKE_API_KEY_0000000000"
+SECRET_TOKEN = "FAKE_SECRET_TOKEN_ABC123"
+
+def connect_to_server(ip, username):
+    print("Connecting to server...")
+    print(f"Server IP   : {ip}")
+    print(f"User        : {username}")
+    print("Status      : Connection successful (SIMULATED)")
+
+def main():
+    print("Client Name :", CLIENT_NAME)
+    print("Client ID   :", CLIENT_ID)
+    connect_to_server(SERVER_IP, USERNAME)
+
+if __name__ == "__main__":
+    main()
